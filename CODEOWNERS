@@ -1,0 +1,3 @@
+# CODEOWNERS тела «lfs-core» — владельцы обязательны к ревью
+*       @rtynbirf
+/.github/  @rtynbirf
