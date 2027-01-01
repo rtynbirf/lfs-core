@@ -2,7 +2,7 @@
  "hologram": 1,
  "root": "05393409d291731dbd910eddfe4e16fec33ece40a1f7596a123db6d32aaa96de",
  "n": 95,
- "storage": 89,
+ "storage": 61,
  "r": 3,
  "self": {
   "name": "lfs-core",
@@ -400,6 +400,12 @@
    "cluster": ""
   },
   {
+   "name": "lex-domus",
+   "desc": "ЖУРНАЛ ДОМА: claim→evidence такт 04:21 UTC — вердикты append-only хеш-цепью, канон lex-naturae v0.7",
+   "lang": "Python",
+   "cluster": ""
+  },
+  {
    "name": "linguistic-code",
    "desc": "Самодостаточный философский артефакт о языке, теле и опыте. δ requires body.",
    "lang": "Python",
@@ -408,6 +414,12 @@
   {
    "name": "pid-integrity",
    "desc": "Закон Сохранения Целостности (PID — Process-Invariant Dynamics): канон ЗСЦ дословно + исполнимая верификация (Нётер flat/U(1) = ДЕРЖИТСЯ, Маделунг 4/4, CBF-демо) + ревизия второго исполнителя · тело д",
+   "lang": "Python",
+   "cluster": ""
+  },
+  {
+   "name": "rent-mechanism-q43",
+   "desc": "Рентный механизм: ядро Q43 v2, шесть законов L1-L6, инвариант I_K. Машинная программа R11-R49 (наблюдение -> атака -> патч).",
    "lang": "Python",
    "cluster": ""
   }
